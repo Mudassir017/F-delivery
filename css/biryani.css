@@ -1,15 +1,15 @@
-/* Header Styles */
+
 .header {
-  height: auto; /* Reset the height */
-  min-height: unset; /* Remove any minimum height if set */
-  background-color: #fff; /* White background for the header */
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for better visibility */
-  position: fixed; /* Fix the navbar at the top */
-  width: 100%; /* Full width */
-  z-index: 1000; /* Ensure it stays above other elements */
+  height: auto; 
+  min-height: unset; 
+  background-color: #fff; 
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+  position: fixed; 
+  width: 100%; 
+  z-index: 1000; 
 }
 
-/* Navbar Styles */
+
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -27,11 +27,11 @@
 }
 
 .navbar .logo img {
-  width: 150px; /* Adjust logo size */
+  width: 150px; 
   height: auto;
 }
 
-/* Hamburger Menu Button */
+
 .menu-toggle {
   display: none;
   flex-direction: column;
@@ -62,7 +62,7 @@
   transform: rotate(-45deg) translate(7px, -7px);
 }
 
-/* Navigation Links */
+
 .navbar .nav-list {
   display: flex;
   gap: 3rem;
@@ -85,8 +85,8 @@
 }
 
 .navbar .nav-list a:hover {
-  color: #f94a3d; /* Highlight color on hover */
-  transform: scale(1.1); /* Slightly enlarge the text */
+  color: #f94a3d; 
+  transform: scale(1.1); 
 }
 
 .navbar .nav-list a.active {
@@ -94,7 +94,7 @@
     color: #f94a3d;
 }
 
-/* Cart Icon */
+
 .cart-icon {
   display: flex;
   align-items: center;
@@ -115,7 +115,7 @@
   color: #f94a3d;
 }
 
-/* Grid Container */
+
 .grid-container {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -126,7 +126,7 @@
   max-width: 1400px;
 }
 
-/* Grid Item */
+
 .grid-item {
   background-color: #fff;
   border-radius: 10px;
@@ -179,8 +179,8 @@
   background-color: #d83c2b;
 }
 
-/* Responsive Design */
-/* Mobile Devices (up to 480px) */
+
+
 @media (max-width: 480px) {
   .header {
     position: relative;
@@ -260,7 +260,7 @@
   }
 }
 
-/* Tablet Devices (481px to 768px) */
+
 @media (min-width: 481px) and (max-width: 768px) {
   .menu-toggle {
     display: flex;
@@ -323,7 +323,7 @@
   }
 }
 
-/* Small Desktops (769px to 1024px) */
+
 @media (min-width: 769px) and (max-width: 1024px) {
   .navbar {
     padding: 12px 40px;
@@ -345,7 +345,7 @@
   }
 }
 
-/* Large Desktops (1025px and above) */
+
 @media (min-width: 1025px) {
   .navbar {
     padding: 12px 60px;
@@ -372,3 +372,5 @@
     height: 220px;
   }
 }
+
+

@@ -1,4 +1,4 @@
-/* General Reset */
+
 body {
   margin: 0;
   padding: 0;
@@ -8,7 +8,7 @@ body {
   color: #333;
 }
 
-/* Header */
+
 .header {
   background-color: rgba(255, 255, 255, 0.9);
   padding: 10px 20px;
@@ -19,7 +19,7 @@ body {
   height: 50px;
 }
 
-/* Wrapper */
+
 .wrapper {
   max-width: 400px;
   margin: 100px auto;
@@ -29,7 +29,7 @@ body {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }
 
-/* Form */
+
 .form h2 {
   text-align: center;
   margin-bottom: 20px;
@@ -77,7 +77,7 @@ body {
   background-color: #ff4c4c;
 }
 
-/* Links */
+
 .links {
   text-align: center;
   margin-top: 15px;
@@ -98,7 +98,7 @@ body {
   text-decoration: underline;
 }
 
-/* Button Hover Effect */
+
 .btn {
   background-color: #ff6b6b;
   color: white;
@@ -113,11 +113,11 @@ body {
 }
 
 .btn:hover {
-  background-color: #a23030; /* Darker red on hover */
-  transform: scale(1.05); /* Slightly enlarge the button */
+  background-color: #a23030; 
+  transform: scale(1.05); 
 }
 
-/* Link Hover Effect */
+
 .links a {
   color: #ff6b6b;
   text-decoration: none;
@@ -126,6 +126,7 @@ body {
 }
 
 .links a:hover {
-  color: #ff4c4c; /* Darker red on hover */
-  text-decoration: underline; /* Underline the link on hover */
+  color: #ff4c4c; 
+  text-decoration: underline; 
 }
+

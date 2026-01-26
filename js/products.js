@@ -1,4 +1,4 @@
-/* ========== Products Slider =========== */
+
 const swiper = new Swiper(".mySwiper", {
   grabCursor: true,
   slidesPerView: 1,
@@ -20,7 +20,7 @@ const swiper = new Swiper(".mySwiper", {
   },
 });
 
-/* ========== Fetch the Products =========== */
+
 
 const getProducts = async () => {
   try {
@@ -40,7 +40,7 @@ window.addEventListener("DOMContentLoaded", async function () {
   displayProductItems(products);
 });
 
-/* ========== Display Products =========== */
+
 const displayProductItems = (items) => {
   let displayProduct = items.map(
     (product) => ` 
@@ -70,7 +70,7 @@ const displayProductItems = (items) => {
   }
 };
 
-/* ========== Filter Products =========== */
+
 const filters = [...document.querySelectorAll(".filters span")];
 
 filters.forEach((filter) => {
@@ -99,3 +99,6 @@ filters.forEach((filter) => {
     }
   });
 });
+
+
+

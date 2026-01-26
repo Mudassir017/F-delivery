@@ -175,16 +175,16 @@
   position: relative;
   margin: 0;
   padding: 20px;
-  font-size: 10px; /* Reduced font size */
+  font-size: 10px; 
   color: #fff;
-  opacity: 0; /* Initially hidden */
-  transform: translateY(20px); /* Start with a slight downward offset */
-  transition: opacity 0.4s ease, transform 0.4s ease; /* Smooth transition for opacity and position */
+  opacity: 0; 
+  transform: translateY(20px); 
+  transition: opacity 0.4s ease, transform 0.4s ease; 
 }
 
 .outer-div:hover .social-text {
-  opacity: 1; /* Fully visible on hover */
-  transform: translateY(0); /* Move to its original position */
+  opacity: 1; 
+  transform: translateY(0); 
 }
 
 .footer {
@@ -218,7 +218,7 @@
   height: 100%;
   width: 100%;
   background-image: url("https://images.unsplash.com/photo-1511207538754-e8555f2bc187?ixlib=rb-0.3.5&ixid=eyJhcHBfaWQi OjEyMDd9&s=88672068827eaeeab540f584b883cc66&auto=format&fit=crop&w=1164&q=80");
-  backdrop-filter: blur(50px); /* Adjust the blur intensity */
+  backdrop-filter: blur(50px); 
   border-radius: 5px;
   display: flex;
   flex-direction: row;
@@ -262,16 +262,16 @@
   position: relative;
   margin: 0;
   padding: 20px;
-  font-size: 14px; /* Reduced font size */
+  font-size: 14px; 
   color: #fff;
-  opacity: 0; /* Initially hidden */
-  transform: translateY(20px); /* Start with a slight downward offset */
-  transition: opacity 0.4s ease, transform 0.4s ease; /* Smooth transition for opacity and position */
+  opacity: 0; 
+  transform: translateY(20px); 
+  transition: opacity 0.4s ease, transform 0.4s ease; 
 }
 
 .outer-div:hover .social-text {
-  opacity: 1; /* Fully visible on hover */
-  transform: translateY(0); /* Move to its original position */
+  opacity: 1; 
+  transform: translateY(0); 
 }
 
 .footer {
@@ -322,7 +322,7 @@
 
     .wave-text span {
       display: inline-block;
-      font-size: 1.5rem; /* Adjust font size for footer */
+      font-size: 1.5rem; 
       color: #fff;
       animation: wave 3s ease-out infinite;
     }
@@ -358,7 +358,7 @@
       animation-delay: 1.8s;
     }
 
-    /* Wave Animation */
+    
     @keyframes wave {
       0%, 100% {
         transform: translateY(0);
@@ -368,22 +368,22 @@
       }
     }
     .header {
-      height: auto; /* Reset the height */
-      min-height: unset; /* Remove any minimum height if set */
-      background-color: #fff; /* White background for the header */
-      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for better visibility */
-      position: fixed; /* Fix the navbar at the top */
-      width: 100%; /* Full width */
-      z-index: 1000; /* Ensure it stays above other elements */
+      height: auto; 
+      min-height: unset; 
+      background-color: #fff; 
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+      position: fixed; 
+      width: 100%; 
+      z-index: 1000; 
     }
     
-    /* Navbar Styles */
+    
     .navbar {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 10px 568px 12px 12px; /* Adjust padding for consistent height */
-      max-width: 1200px; /* Center the navbar content */
+      padding: 10px 568px 12px 12px; 
+      max-width: 1200px; 
       margin: 0 auto; /
       
       
@@ -397,15 +397,15 @@
     }
     
     .navbar .logo img {
-      width: 150px; /* Adjust logo size */
+      width: 150px; 
       height: auto;
     
     }
     
-    /* Navigation Links */
+    
     .navbar .nav-list {
       display: flex;
-      gap: 3rem; /* Space between links */
+      gap: 3rem; 
       list-style: none;
       margin: 0;
       padding: 0;
@@ -424,8 +424,8 @@
     }
     
     .navbar .nav-list a:hover {
-      color: #f94a3d; /* Highlight color on hover */
-      transform: scale(1.1); /* Slightly enlarge the text */
+      color: #f94a3d; 
+      transform: scale(1.1); 
     }
     
     .navbar .nav-list a.active {
@@ -433,23 +433,24 @@
         color: #f94a3d;
     }
     
-    /* Cart Icon */
+    
     .cart-icon {
       display: flex;
       align-items: center;
-      margin-left: 10px; /* Add space between the menu button and the cart icon */
+      margin-left: 10px; 
       font-size: 1.6rem;
       color: #69697b;
       cursor: pointer;
     }
     
     .cart-icon i {
-      font-size: 22px; /* Adjust the size of the cart icon */
+      font-size: 22px; 
       margin-right: 5px;
     }
     
     .cart-icon span {
       font-size: 15px;
       font-weight: bold;
-      color: #f94a3d; /* Highlight the cart count */
+      color: #f94a3d; 
     }
+

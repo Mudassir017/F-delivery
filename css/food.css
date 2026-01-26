@@ -1,5 +1,5 @@
-/* filepath: c:\Users\Hp\React Basics\food\css\food.css */
-/* Header Styles */
+
+
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap");
 
 .header {
@@ -7,7 +7,7 @@
   min-height: unset;
 }
 
-/* Navbar Styles */
+
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -120,7 +120,7 @@
   color: #f94a3d;
 }
 
-/* Tablet Styles (768px to 1024px) */
+
 @media (max-width: 1024px) {
   .navbar .nav-list {
     margin-left: 15rem;
@@ -137,7 +137,7 @@
   }
 }
 
-/* Mobile Tablet Styles (600px to 768px) */
+
 @media (max-width: 768px) {
   .navbar {
     flex-direction: column;
@@ -187,7 +187,7 @@
   }
 }
 
-/* Small Mobile Styles (below 600px) */
+
 @media (max-width: 600px) {
   .navbar {
     padding: 8px 10px;
@@ -239,3 +239,4 @@
     margin: 8px 0 0;
   }
 }
+

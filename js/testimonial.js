@@ -1,4 +1,4 @@
-/* ========== Get Testimonials =========== */
+
 const getTestimonials = async () => {
   try {
     const results = await fetch('./data/testimonials.json');
@@ -19,7 +19,7 @@ window.addEventListener('DOMContentLoaded', async function () {
   filter();
 });
 
-/* ========== Display Testimonials =========== */
+
 const displayTestimonials = (items) => {
   let testimonials = items.map(
     (item) => ` 
@@ -50,7 +50,7 @@ const displayTestimonials = (items) => {
   testimonialsWrapper.innerHTML = testimonials;
 };
 
-/* ========== Filter Testimonials =========== */
+
 function filter() {
   const testimonial = [...document.querySelectorAll('.testimonial')];
   for (let i = 0; i < cards.length; i++) {
@@ -74,3 +74,6 @@ function filter() {
     };
   }
 }
+
+
+

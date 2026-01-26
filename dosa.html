@@ -14,7 +14,12 @@
         <a href="index.html" class="logo d-flex">
           <img src="./images/logo.png" alt="Logo" />
         </a>
-        <ul class="nav-list d-flex">
+        <button class="menu-toggle" id="menuToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-list d-flex" id="navList">
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
           <a href="shop.html">Cart</a>
@@ -87,5 +92,26 @@
 
 </body>
   
+<script>
+  // Hamburger Menu Toggle
+  const menuToggle = document.getElementById('menuToggle');
+  const navList = document.getElementById('navList');
+
+  menuToggle.addEventListener('click', () => {
+    menuToggle.classList.toggle('active');
+    navList.classList.toggle('show');
+  });
+
+  // Close menu when a link is clicked
+  const navLinks = navList.querySelectorAll('a');
+  navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      menuToggle.classList.remove('active');
+      navList.classList.remove('show');
+    });
+  });
+</script>
 <script src="./js/biryani.js"></script>
 </html>
+
+

@@ -1,21 +1,21 @@
-/* Header Styles */
+
 .header {
-    height: auto; /* Reset the height */
-    min-height: unset; /* Remove any minimum height if set */
-    background-color: #fff; /* White background for the header */
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for better visibility */
-    position: fixed; /* Fix the navbar at the top */
-    width: 100%; /* Full width */
-    z-index: 1000; /* Ensure it stays above other elements */
+    height: auto; 
+    min-height: unset; 
+    background-color: #fff; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+    position: fixed; 
+    width: 100%; 
+    z-index: 1000; 
   }
   
-  /* Navbar Styles */
+  
   .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px 568px 12px 12px; /* Adjust padding for consistent height */
-    max-width: 1200px; /* Center the navbar content */
+    padding: 10px 568px 12px 12px; 
+    max-width: 1200px; 
     margin: 0 auto; /
     
   }
@@ -28,14 +28,14 @@
   }
   
   .navbar .logo img {
-    width: 150px; /* Adjust logo size */
+    width: 150px; 
     height: auto;
   }
   
-  /* Navigation Links */
+  
   .navbar .nav-list {
     display: flex;
-    gap: 3rem; /* Space between links */
+    gap: 3rem; 
     list-style: none;
     margin: 0;
     padding: 0;
@@ -53,8 +53,8 @@
   }
   
   .navbar .nav-list a:hover {
-    color: #f94a3d; /* Highlight color on hover */
-    transform: scale(1.1); /* Slightly enlarge the text */
+    color: #f94a3d; 
+    transform: scale(1.1); 
   }
   
   .navbar .nav-list a.active {
@@ -62,32 +62,32 @@
       color: #f94a3d;
   }
   
-  /* Cart Icon */
+  
   .cart-icon {
     display: flex;
     align-items: center;
-    margin-left: 10px; /* Add space between the menu button and the cart icon */
+    margin-left: 10px; 
     font-size: 1.6rem;
     color: #69697b;
     cursor: pointer;
   }
   
   .cart-icon i {
-    font-size: 22px; /* Adjust the size of the cart icon */
+    font-size: 22px; 
     margin-right: 5px;
   }
   
   .cart-icon span {
     font-size: 15px;
     font-weight: bold;
-    color: #f94a3d; /* Highlight the cart count */
+    color: #f94a3d; 
   }
   
-  /* Grid Container */
+  
   .grid-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Responsive grid */
-    gap: 20px; /* Space between grid items */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    gap: 20px; 
     padding: 20px;
     margin: 0 auto;
     padding-top: 117px;
@@ -96,7 +96,7 @@
   
   }
   
-  /* Grid Item */
+  
   .grid-item {
     background-color: #fff;
     border-radius: 10px;
@@ -142,7 +142,7 @@
     background-color: #d83c2b;
   }
   
-  /* Responsive Design */
+  
   @media (max-width: 768px) {
     .navbar {
       flex-direction: column;
@@ -157,7 +157,8 @@
     }
   
     .navbar .logo img {
-      width: 120px; /* Adjust logo size for smaller screens */
+      width: 120px; 
     }
   }
   
+

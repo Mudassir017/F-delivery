@@ -1,6 +1,6 @@
-/* ========== Google Fonts =========== */
+
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
-/* ========== CSS Variables =========== */
+
 :root {
   --primary-color: #f94a3d;
   --yellow-color: #ffcf03;
@@ -71,7 +71,7 @@ img {
   height: auto;
 }
 
-/* ========== Custom Classes =========== */
+
 .container {
   max-width: 120rem;
   padding: 0 3rem;
@@ -101,7 +101,7 @@ img {
   align-items: center;
 }
 
-/* ========== Header =========== */
+
 .header {
   min-height: 100vh;
   background: linear-gradient(45deg, rgba(249, 74, 61, 0.1) 60%, rgba(255, 229, 7, 0.1));
@@ -225,7 +225,7 @@ img {
   display: none;
 }
 
-/* Navigation Links Hover Effect */
+
 .nav-list a {
   color: #69697b;
   font-size: 1.6rem;
@@ -323,7 +323,7 @@ img {
   }
 }
 
-/* ========== Home =========== */
+
 .header .home {
   height: calc(100vh - 8.5rem);
 }
@@ -504,7 +504,7 @@ img {
   }
 }
 
-/* ========== SignIn Form =========== */
+
 .header .wrapper {
   position: fixed;
   top: 0;
@@ -633,7 +633,7 @@ img {
   }
 }
 
-/* ========== Services =========== */
+
 .services {
   padding: 10rem 0 10rem;
 }
@@ -714,7 +714,7 @@ img {
   }
 }
 
-/* ========== about =========== */
+
 .about {
   background-color: var(--grey-color-1);
   padding: 10rem 0 10rem;
@@ -822,7 +822,7 @@ img {
   }
 }
 
-/* ========== Recipes =========== */
+
 .recipes {
   padding: 10rem 0 10rem;
 }
@@ -987,7 +987,7 @@ img {
   }
 }
 
-/* ========== Testimonials =========== */
+
 .testimonials {
   padding: 10rem 0 10rem;
   background-color: var(--grey-color-1);
@@ -1185,7 +1185,7 @@ img {
   }
 }
 
-/* ========== App =========== */
+
 .app {
   padding: 10rem 0 20rem;
 }
@@ -1323,7 +1323,7 @@ img {
   }
 }
 
-/* ========== Footer =========== */
+
 .footer {
   background: linear-gradient(145deg, rgba(249, 74, 61, 0.1) 60%, rgba(255, 229, 7, 0.1));
   padding: 10rem 3rem 10rem;
@@ -1390,7 +1390,7 @@ img {
   margin-bottom: 2rem;
 }
 
-/* Footer Links Hover Effect */
+
 .footer a {
   color: var(--default-color);
   font-size: 1.5rem;
@@ -1503,3 +1503,4 @@ img {
     width: 10rem;
   }
 }
+
